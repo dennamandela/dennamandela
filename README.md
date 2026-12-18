@@ -1,108 +1,165 @@
 # Hey, I'm Denna Mandela 👋
 
-### DevOps Engineer | Infrastructure Automation | CI/CD | Observability
+**DevOps Engineer | Cloud-Native Infrastructure | CI/CD | Platform Engineering**
 
-I’m a DevOps Engineer passionate about building reliable infrastructure, automating deployment workflows, and improving production reliability.
+*From Linux to live traffic.*
 
-I work with containerized environments, CI/CD pipelines, infrastructure automation, monitoring, and security to make application delivery more efficient and maintainable.
+I'm a DevOps Engineer working across Linux infrastructure, containerized applications, CI/CD pipelines, and cloud-native environments.
 
-- 🐳 Containerization with Docker & Docker Compose
-- ⚙️ CI/CD automation with Jenkins
-- 🚀 Blue-Green Deployment & release management
-- 🏗️ Infrastructure automation with Ansible
-- 📊 Monitoring & observability with Prometheus, Grafana, and Loki
-- 🔐 Secrets management with HashiCorp Vault
-- ☁️ AWS, Amazon S3, and cloud infrastructure
-- 🛡️ Backup strategies, disaster recovery, and production troubleshooting
+My work focuses on making application delivery more reliable, repeatable, and easier to troubleshoot — from source code and container builds to application deployments, reverse proxies, and observability.
+
+Beyond my day-to-day work, I build engineering tools and explore platform engineering, distributed systems, and AI infrastructure.
+
+\
+
 
 ---
 
-## 🛠️ Tech Stack
+## Technical Experience
 
-**Infrastructure & Automation**
-
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=flat-square&logo=ansible&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
-
-**CI/CD & Version Control**
-
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-
-**Monitoring & Observability**
-
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
-![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
-![Loki](https://img.shields.io/badge/Grafana_Loki-F46800?style=flat-square&logo=grafana&logoColor=white)
-
-**Cloud & Security**
-
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
-![Amazon S3](https://img.shields.io/badge/Amazon_S3-569A31?style=flat-square&logo=amazons3&logoColor=white)
-![HashiCorp Vault](https://img.shields.io/badge/HashiCorp_Vault-000000?style=flat-square&logo=vault&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
-
-**Databases**
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white)
+- **Container Orchestration** — Working with Kubernetes and Red Hat OpenShift at the workload and namespace level, including deployments, services, routes, resource configuration, and rollout troubleshooting.
+- **CI/CD Engineering** — Building and maintaining automated delivery workflows using Jenkins, GitLab, GitLab Runner, Harbor, and SonarQube.
+- **Containerization & Release Management** — Managing containerized applications with Docker, Docker Compose, and Blue-Green deployment strategies.
+- **Linux & Networking** — Working with Linux and RHEL, Nginx reverse proxies, DNS, TLS, application connectivity, and infrastructure troubleshooting.
+- **Infrastructure Automation** — Automating server configuration and deployment workflows using Ansible and scripting.
+- **Observability** — Implementing metrics collection, centralized logging, dashboards, and infrastructure monitoring using Prometheus, Grafana, Loki, and Grafana Alloy.
+- **Infrastructure Security** — Integrating HashiCorp Vault into CI/CD workflows for secrets management and credential handling.
+- **Backup & Disaster Recovery** — Working with database backups, Amazon S3, recovery procedures, and infrastructure resilience.
+- **Operational Reliability** — Investigating deployment failures, container startup issues, image pull errors, application dependencies, and service connectivity.
 
 ---
 
-## 🚀 Areas of Experience
+## Technology Stack
 
-- **CI/CD Engineering:** Building automated build and deployment pipelines using Jenkins.
-- **Container Orchestration & Deployment:** Managing containerized applications with Docker Compose and implementing Blue-Green deployment strategies.
-- **Infrastructure Automation:** Automating server configuration and deployment workflows with Ansible.
-- **Observability:** Implementing infrastructure metrics, log aggregation, dashboards, and monitoring with Prometheus, Grafana, Loki, and Grafana Alloy.
-- **Secrets Management:** Integrating HashiCorp Vault into deployment workflows to manage sensitive credentials.
-- **Cloud & Backup:** Working with AWS services and Amazon S3 for infrastructure integrations and database backup storage.
-- **Production Reliability:** Troubleshooting production incidents, maintaining health checks, and documenting operational procedures.
-- **Disaster Recovery:** Developing backup, recovery, and infrastructure resilience practices.
+### Cloud-Native & Container Infrastructure
+
+
+
+
+\
+
+
+### Infrastructure & Automation
+
+
+
+
+\
+
+
+### CI/CD & Software Delivery
+
+
+
+
+
+\
+
+
+### Monitoring & Observability
+
+
+
+\
+
+
+### Cloud & Security
+
+
+
+\
+
+
+### Databases & Caching
+
+
+
+\
+
+
+### Programming & Tooling
+
+
+\
+
 
 ---
 
-## 📊 GitHub Statistics
+## Selected Engineering Projects
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=dennamandela&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dennamandela&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
-</p>
+### OpsKit
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=dennamandela&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
-</p>
+*DevOps CLI Toolkit · In Development*
 
----
+A Python-based CLI toolkit designed to simplify operational troubleshooting across software delivery systems.
 
-## 🎯 Currently Focused On
+- Inspect GitLab projects, pipelines, jobs, and execution logs.
+- Inspect Jenkins jobs, builds, and console output.
+- Explore Harbor repositories and container artifacts.
+- Designed around read-only operations, credential redaction, and secure API communication.
 
-- Improving CI/CD automation and deployment reliability
-- Building better monitoring and alerting systems
-- Strengthening infrastructure security
-- Automating backup and disaster recovery workflows
-- Exploring cloud-native and platform engineering practices
+**Stack:** Python, Typer, Rich, REST APIs.
 
----
+### [Velqora Deploy](https://github.com/dennamandela/deploy-platform)
 
-## 🤝 Let's Connect
+*Developer Deployment Platform · In Development*
 
-I'm always interested in connecting with engineers and teams working on DevOps, cloud infrastructure, automation, and platform engineering.
+A personal platform engineering project exploring how developers can deploy applications without managing the underlying infrastructure directly.
 
-<p>
-  <a href="https://github.com/dennamandela">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <a href="https://www.instagram.com/denna.mandela/">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>
-</p>
+- Static-first deployment platform.
+- GitHub repository integration.
+- Automated build and deployment workflows.
+- Deployment lifecycle and infrastructure abstraction.
+
+**Stack:** Next.js, Laravel, MySQL.
+
+### [Personal Engineering Portfolio](https://dennamandela.vercel.app/)
+
+A technical portfolio documenting my engineering experience, infrastructure architecture, and operational case studies.
+
+**Stack:** HTML5, Tailwind CSS, JavaScript, SVG, Vercel.
 
 ---
 
-<p align="center">
-  <i>"Automate the repetitive. Observe the critical. Engineer for reliability."</i>
-</p>
+## Currently Exploring
+
+My current focus is strengthening my DevOps and platform engineering expertise while expanding into Generative AI Engineering.
+
+| Area                         | Focus                                                                  |
+| ---------------------------- | ---------------------------------------------------------------------- |
+| Cloud-Native Engineering     | Kubernetes, OpenShift, workload reliability, resource management       |
+| Platform Engineering         | Deployment platforms, developer experience, infrastructure abstraction |
+| Site Reliability Engineering | Capacity planning, scalability, observability, incident management     |
+| Generative AI Engineering    | LLM applications, RAG, AI agents, model integration                    |
+| MLOps & LLMOps               | Model serving, deployment pipelines, monitoring, AI infrastructure     |
+
+### AI & Machine Learning — Learning Stack
+
+
+
+\
+
+
+---
+
+## GitHub Activity
+
+\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=dennamandela&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=dennamandela\&show_icons=true\&theme=tokyonight\&hide_border=true)" alt="GitHub Statistics" />   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=dennamandela&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=dennamandela\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Most Used Languages" /> \</p>
+
+\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=dennamandela&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=dennamandela\&theme=tokyonight\&hide_border=true)" alt="GitHub Contribution Streak" /> \</p>
+
+---
+
+## Connect
+
+I'm interested in connecting with engineers working on DevOps, cloud-native infrastructure, platform engineering, distributed systems, and AI infrastructure.
+
+
+\
+
+
+---
+
+\<p align="center">
+&#x20; \<i>Automate the repetitive. Observe the critical. Engineer for reliability.\</i>
+\</p>
